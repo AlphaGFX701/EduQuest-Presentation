@@ -7,7 +7,7 @@
 
 **Explore the evidence behind EduQuest's C lessons, battle questions and progress tracking.**
 
-[📜 Presentation slides](EduQuest-25.pdf) · [🎤 Speaker script](Script.pdf) · [📊 Lesson & question workbook](Review25.xlsx) · [🔍 Evidence review](Audit25.pdf)
+[🎮 Open presentation](https://eduquest-presentation.vercel.app/) · [📜 Presentation slides](EduQuest-25.pdf) · [🎤 Speaker script](Script.pdf) · [📊 Lesson & question workbook](Review25.xlsx) · [🔍 Evidence review](Audit25.pdf)
 
 </div>
 
@@ -29,3 +29,4 @@
 Open `index.html` in a browser. Use the arrow keys to move between slides and `N` for on-screen notes. The presentation includes recorded gameplay, links to sources and interactive evidence.
 
 The work is a progress presentation. C content review by a subject expert is pending.
+
