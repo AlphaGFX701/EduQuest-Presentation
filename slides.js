@@ -35,7 +35,7 @@ const slides=[
   "Game preview",
   "EduQuest in action",
   "Four regions · Three classes · Boss battles",
-  "Game footage · 1 min 08 sec",
+  "Full trailer · 2 min 11 sec",
   "preview",
   "Play trailer|play",
   "Watch for the question before the player attacks."
@@ -171,5 +171,5 @@ const slides=[
   "We followed one question from a lesson to a battle and a saved mistake. Next, I will ask a C expert to check the lessons, questions and answers. Thank you. I am ready for your questions."
  ]
 ];
-const cues=["Start with the project goal.", "Play the full clip with sound. Pause your talk for 68 seconds.", "Point to the include line, then the call to printf.", "Point to lessons 10\u201312. Keep the Excel map for questions.", "Point to the scope on page 3.", "Point to stop 01 on the island.", "Open Try the question. Wait five seconds. Press Esc, then Check row 13. Close with Esc.", "Point to the power bar and the commands.", "Show the recorded math.h test. Seven HP is the result in this fight.", "Point to 73 HP and half power before returning to the Academy.", "Read the question in Bug Memory and compare it with Excel row 13.", "Point to the abstract. Keep the study results separate from this project.", "Show section 1.3.1.4 and the last three lessons.", "Open References and point to entry 5. Press Esc to return.", "Leave this slide on screen for questions."];
+const cues=["Start with the project goal.", "For the timed talk, open the 1:08 clip. The 2:11 trailer is available for a longer demo.", "Point to the include line, then the call to printf.", "Point to lessons 10\u201312. Keep the Excel map for questions.", "Point to the scope on page 3.", "Point to stop 01 on the island.", "Open Try the question. Wait five seconds. Press Esc, then Check row 13. Close with Esc.", "Point to the power bar and the commands.", "Show the recorded math.h test. Seven HP is the result in this fight.", "Point to 73 HP and half power before returning to the Academy.", "Read the question in Bug Memory and compare it with Excel row 13.", "Point to the abstract. Keep the study results separate from this project.", "Show section 1.3.1.4 and the last three lessons.", "Open References and point to entry 5. Press Esc to return.", "Leave this slide on screen for questions."];
 Object.assign(window,{slides,lessons,islands,cues});

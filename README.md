@@ -15,6 +15,8 @@
 
 [เปิดสารบัญหลักฐานภาษาไทย หน้า 16](https://eduquest-presentation.vercel.app/#16) · กด T เพื่อกลับสารบัญ
 
+[🎬 Four Realms trailer · 2:11](https://eduquest-presentation.vercel.app/media/Gameplay.mp4) · [Short clip for the 10-minute talk · 1:08](https://eduquest-presentation.vercel.app/media/Gameplay-Short.mp4)
+
 ### ✦ Presentation materials
 
 | Material | What it contains |

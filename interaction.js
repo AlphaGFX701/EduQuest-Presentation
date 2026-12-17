@@ -22,7 +22,7 @@ function decorate(s){
  if(pos===1){
  const v=s.querySelector('video'),b=s.querySelector('[data-do=play]')
  v.onplay=()=>b.textContent='Pause trailer'
- v.onpause=()=>b.textContent=v.ended?'Replay trailer':'Play trailer · 1:08'
+ v.onpause=()=>b.textContent=v.ended?'Replay trailer':'Play trailer · 2:11'
 }
  if(pos===8)s.querySelector('figcaption').innerHTML='<b>50%</b> Damage &nbsp; / &nbsp; Healing &nbsp; / &nbsp; Block'
  if(!aside.hidden)notes()
