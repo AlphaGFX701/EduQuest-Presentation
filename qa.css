@@ -1,0 +1,21 @@
+#track{grid-template-columns:repeat(30,1fr);gap:2px}
+#track i.lit:nth-child(n+16){background:#ffd68b}
+.scene.thai{display:grid;grid-template-columns:1.04fr 1fr;gap:3vw;align-content:center;padding:2vh 4vw;font:clamp(16px,min(1.65vw,3vh),32px)/1.52 Tahoma,sans-serif;background:radial-gradient(ellipse at 85% 30%,#133345,#09101e 68%);color:#edf5ff}
+.thai:has(.topics){grid-template-columns:1fr;gap:2vh}
+.thai h2{font:bold 1.48em/1.32 Tahoma,sans-serif;color:#fff0c9;margin:.45em 0}
+.thai p{font:inherit;margin:.6em 0}
+.thai b{color:#72f1cc}
+.thai .hint{border-left:4px solid #ffc56e;color:#ffdda1;font-size:.9em;padding-left:1em}
+.thai .topics{display:grid;grid-template-columns:1fr 1fr;gap:.42em 1em}
+.thai .topics button{text-align:left;font-size:.92em;padding:.38em 1em}
+.thai .topics b{display:inline-block;width:3.7em}
+.thai button,.thai a.btn,button[data-do=goto15]{font-family:Tahoma,sans-serif}
+.thai .proof{min-width:0}
+.thai figure{width:100%;margin:0}
+.thai .pic img{object-fit:contain;max-height:42vh;width:100%}
+.thai .question{padding:1.25em;background:#101c2e;border:2px solid #a6895b;margin-bottom:.8em;overflow-wrap:anywhere}
+.thai .question strong{color:#ffdb93}
+.thai .buttons{margin-top:.6em;gap:.4em}
+.thai .buttons>* , .thai .proof button:not(.pic){font-size:.78em;padding:.46em .7em}
+@media print{#handout .thai{font-size:21px;gap:24px;padding:30px 48px 55px}#handout .thai .topics button{display:block;color:white}#handout .thai .proof button:not(.pic),#handout .thai .buttons{display:none}}
+#slide.scene.thai{grid-template-columns:1.04fr 1fr;gap:3vw}#slide.scene.thai:has(.topics){grid-template-columns:1fr;gap:1.4vh}#slide.thai .topics button{padding:.32em 1em}

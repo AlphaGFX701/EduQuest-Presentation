@@ -6,7 +6,8 @@ function motion(){
  document.querySelectorAll('.hero video').forEach(v=>pause?v.pause():v.play().catch(()=>{}))
 }
 function notes(){
- aside.innerHTML=btn('Close ×','notes')+'<small>'+slides[pos][0]+' – '+(slides[pos+1]?.[0]||'10:00')+'</small><h3>'+slides[pos][2]+'</h3><div class="cue">'+cues[pos]+'</div><p>'+slides[pos][7]+'</p>'+link('Script and timer','notes.html#n'+pos)
+ aside.innerHTML=btn('Close ×','notes')+'<small>'+slides[pos][0]+' – '+(pos>=14?'10:00':slides[pos+1][0])+'</small><h3>'+slides[pos][2]+'</h3><div class="cue">'+cues[pos]+'</div><p>'+slides[pos][7]+'</p>'+link('Script and timer','notes.html#n'+pos)
+ if(pos>=talkLength)aside.innerHTML=btn('ปิด ×','notes')+'<h3>'+slides[pos][2]+'</h3><p>'+esc(slides[pos][7])+'</p><p>'+esc(cues[pos])+'</p>'
  aside.scrollTop=0
 }
 function decorate(s){
